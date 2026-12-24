@@ -1,2 +1,15 @@
-# econophysics-notes
-Reading notes, replications, and a multi-agent market simulation. Question: can simple herding rules produce fat tails and sudden crashes?
+# Econophysics Notes
+
+Reading notes and a market simulation, in progress.
+
+Question: can simple herding rules produce fat tails and sudden crashes?
+
+## Progress
+
+- [x] Create this repository
+- [ ] Read 10 papers
+- [ ] Build my own model
+
+## Log
+
+- 2026-12-24: repository created
