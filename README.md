@@ -13,3 +13,4 @@ Question: can simple herding rules produce fat tails and sudden crashes?
 ## Log
 
 - 2026-12-24: repository created
+- 2026-12-28: herding rule added; at p=0.1 the market collapses to 0
