@@ -8,3 +8,5 @@
 |0.03|87.96|69.61|102|
 |0.05|53.17|53.17|116|
 |0.1|0.0|0.0|100|
+
+The numbers in this sheet are inconsistent. Why is the final price at p = 0.001 (113.93) higher than at p = 0 (92.61)? This is most likely random noise, because each p was run only once. Next: repeat each p with 20 different random seeds and compare the average daily volatility (std of returns).
