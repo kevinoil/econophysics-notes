@@ -24,4 +24,4 @@ for day in range(T):
     prev_dir = 1 if net > 0 else (-1 if net < 0 else 0)
 
 print("final price:", round(prices[-1],2))
-print("min/max price:", round(min(prices),2), round(max(prices)))
+print("min/max price:", round(min(prices),2), round(max(prices),2))
