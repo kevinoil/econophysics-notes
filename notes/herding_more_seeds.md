@@ -1,5 +1,7 @@
 ## 20 seeds per p (mean over seeds)
 
+Setup: N=1000, T=1000, lambda=0.0001, seeds 1-20 per p
+
 | p | mean daily std (%) | mean max daily move (%) | final price range |
 |---|---|---|---|
 | 0 | 0.32 | 1.11 | 86.4 – 126.0 |
