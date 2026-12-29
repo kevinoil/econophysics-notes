@@ -1,3 +1,5 @@
+Setup: N=1000, T=1000, lambda=0.0001, one run per p, seed=42
+
 |p|final price|min|max|    
 |---|---|---|---|
 |0|92.61|92.44|102|
