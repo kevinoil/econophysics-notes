@@ -8,7 +8,7 @@ Question: can simple herding rules produce fat tails and sudden crashes?
 
 - [x] Create this repository
 - [ ] Read 10 papers
-- [ ] Build my own model
+- [x] Build my own model
 
 ## Log
 
