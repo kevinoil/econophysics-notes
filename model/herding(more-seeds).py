@@ -26,7 +26,7 @@ def run(p, seed):
         price = price * (1 + r)
         prices.append(price)
         returns.append(r)
-        prev_dir = 1 if net > 0 else -1
+        prev_dir = 1 if net > 0 else (-1 if net < 0 else 0)
 
     return prices, returns
 
