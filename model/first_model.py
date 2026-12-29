@@ -5,7 +5,7 @@ random.seed(42)
 N = 1000
 T = 1000
 price = 100.0
-prices = []
+prices = [price]
 
 for day in range(T):
     net = 0
@@ -20,6 +20,6 @@ for day in range(T):
 
 print("top 10 prices:", [round(p,2)for p in prices[:10]])
 print("final price", round(prices[-1],2))
-print("mini/max", round(min(prices),2), round(max(prices),2))
+print("min/max", round(min(prices),2), round(max(prices),2))
 
 
